@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Tienda de ropa</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+</head>
+
+<body class="ucse-content" style="max-width: 1200px">
+    <!-- Sidebar/menu -->
+    <nav class="ucse-sidebar ucse-bar-block ucse-white ucse-collapse ucse-top" style="z-index: 3; width: 250px" id="mySidebar">
+        <div class="ucse-container ucse-display-container ucse-padding-16">
+            <i onclick="ucse_close()" class="fa fa-remove ucse-hide-large ucse-button ucse-display-topright"></i>
+            <h3 class="ucse-wide"><b>LOGO</b></h3>
+        </div>
+        <div class="ucse-padding-64 ucse-large ucse-text-grey" style="font-weight: bold">
+            <a href="#" class="ucse-bar-item ucse-button">Shirts</a>
+            <a href="#" class="ucse-bar-item ucse-button">Dresses</a>
+            <a onclick="myAccFunc()" href="javascript:void(0)" class="ucse-button ucse-block ucse-white ucse-left-align" id="myBtn">
+          Jeans <i class="fa fa-caret-down"></i>
+        </a>
+            <div id="demoAcc" class="ucse-bar-block ucse-hide ucse-padding-large ucse-medium">
+                <a href="#" class="ucse-bar-item ucse-button ucse-light-grey"><i class="fa fa-caret-right ucse-margin-right"></i>Skinny</a
+          >
+          <a href="#" class="ucse-bar-item ucse-button">Relaxed</a>
+                <a href="#" class="ucse-bar-item ucse-button">Bootcut</a>
+                <a href="#" class="ucse-bar-item ucse-button">Straight</a>
+            </div>
+            <a href="#" class="ucse-bar-item ucse-button">Jackets</a>
+            <a href="#" class="ucse-bar-item ucse-button">Gymwear</a>
+            <a href="#" class="ucse-bar-item ucse-button">Blazers</a>
+            <a href="#" class="ucse-bar-item ucse-button">Shoes</a>
+        </div>
+        <a href="#footer" class="ucse-bar-item ucse-button ucse-padding">Contact</a
+      >
+      <a
+        href="javascript:void(0)"
+        class="ucse-bar-item ucse-button ucse-padding"
+        onclick="document.getElementById('newsletter').style.display='block'"
+        >Newsletter</a
+      >
+      <a href="#footer" class="ucse-bar-item ucse-button ucse-padding"
+        >Subscribe</a
+      >
+    </nav>
+
+    <!-- Top menu on small screens -->
+    <header class="ucse-bar ucse-top ucse-hide-large ucse-black ucse-xlarge">
+      <div class="ucse-bar-item ucse-padding-24 ucse-wide">LOGO</div>
+      <a
+        href="javascript:void(0)"
+        class="ucse-bar-item ucse-button ucse-padding-24 ucse-right"
+        onclick="ucse_open()"
+        ><i class="fa fa-bars"></i
+      ></a>
+        </header>
+
+        <!-- Overlay effect when opening sidebar on small screens -->
+        <div class="ucse-overlay ucse-hide-large" onclick="ucse_close()" style="cursor: pointer" title="close side menu" id="myOverlay"></div>
+
+        <!-- !PAGE CONTENT! -->
+        <div class="ucse-main" style="margin-left: 250px">
+            <!-- Push down content on small screens -->
+            <div class="ucse-hide-large" style="margin-top: 83px"></div>
+
+            <!-- Top header -->
+            <header class="ucse-container ucse-xlarge">
+                <p class="ucse-left">Jeans</p>
+                <p class="ucse-right">
+                    <i class="fa fa-shopping-cart ucse-margin-right"></i>
+                    <i class="fa fa-search"></i>
+                </p>
+            </header>
+
+            <!-- Image header -->
+            <div class="ucse-display-container ucse-container">
+                <img src="./img/jeans.png" alt="Jeans" style="width: 100%" />
+                <div class="ucse-display-topleft ucse-text-white" style="padding: 24px 48px">
+                    <h1 class="ucse-jumbo ucse-hide-small">New arrivals</h1>
+                    <h1 class="ucse-hide-large ucse-hide-medium">New arrivals</h1>
+                    <h1 class="ucse-hide-small">COLLECTION 2016</h1>
+                    <p>
+                        <a href="#jeans" class="ucse-button ucse-black ucse-padding-large ucse-large">SHOP NOW</a
+            >
+          </p>
+        </div>
+      </div>
+
+      <div class="ucse-container ucse-text-grey" id="jeans">
+        <p>8 items</p>
+      </div>
+
+      <!-- TODO: Product grid -->
+       <div class="card-container">
+      <div class="card">
+        <img src="./img/jeans1.png" alt="Rippied Skinny Jeans">
+        <h3>Rippied Skinny Jeans</h3>
+        <p>$24.99</p>
+      </div>
+      <div class="card">
+        <img src="./img/jeans2.png" alt="Mega Rippied Jeans">
+        <h3>Mega Rippied Jeans</h3>
+        <p>$19.99</p>
+      </div>
+      <div class="card">
+        <img src="./img/jeans2.png" alt="Mega Rippied Jeans">
+        <h3>Mega Rippied Jeans</h3>
+        <p>$19.99</p>
+      </div>
+      <div class="card">
+        <img src="./img/jeans3.png" alt="Washed Skinny Jeans">
+        <h3>Washed Skinny Jeans</h3>
+        <p>$20.50</p>
+      </div>
+        <div class="card">
+        <img src="./img/jeans3.png" alt=" Washed Skinny Jeans">
+        <h3>Washed Skinny Jeans</h3>
+        <p>$20.50</p>
+      </div>
+      <div class="card">
+        <img src="./img/jeans4.png" alt="Rippied Jeans">
+        <h3>Rippied Jeans</h3>
+        <p>$14.99</p>
+      </div>
+        <div class="card">
+        <img src="./img/jeans4.png" alt="Rippied Jeans">
+        <h3>Vintage SkinnyJeans</h3>
+        <p1>$14.99</p1>
+      </div>
+      <div class="card">
+        <img src="./img/jeans1.png" alt="Rippied Skinny Jeans">
+        <h3>Rippied Skinny Jeans</h3>
+        <p>$24.99</p>
+      </div>
+    </div>
+
+      <!-- Subscribe section -->
+      <div class="ucse-container ucse-black ucse-padding-32">
+        <h1>Subscribe</h1>
+        <p>To get special offers and VIP treatment:</p>
+        <p>
+          <input
+            class="ucse-input ucse-border"
+            type="text"
+            placeholder="Enter e-mail"
+            style="width: 100%"
+          />
+        </p>
+        <button type="button" class="ucse-button ucse-red ucse-margin-bottom">
+          Subscribe
+        </button>
+      </div>
+
+      <!-- TODO: Footer -->
+
+      <div class="ucse-black ucse-center ucse-padding-24">
+        Powered by
+        <u>UCSE</u>
+      </div>
+      <div class="container">
+              <div class="form-container">
+        <form>
+          <h2>Contact</h2>
+          <p>Questions? Go ahead</p>
+          <label for="name"></label>
+          <input type="text" id="name" name="name" placeholder="name" required /><br>
+          <label for="email"></label>
+          <input type="email" id="email" name="email" placeholder="email"><br>
+          <label for="subject"></label>
+          <input type="text" id="subject" name="subject" placeholder="Subject"><br>
+          <label for="Message"></label>
+          <input type="text" id="Message" name="Message" placeholder="Message"><br>
+          <button type="submit">Send</button>
+        </form>
+      </div>
+      <div class= "about-container">
+        <h3>About</h3>
+        <ul>
+          <li><p>About us</p></li>
+          <li><p>Were'hiring</p></li>
+          <li><p>Support</p></li>
+          <li><p>find store</p></li>
+          <li><p>Shipment</p></li>
+          <li><p>Playment</p></li>
+          <li><p>Gift</p></li>
+          <li><p>Card</p></li>
+          <li><p>Return</p></li>
+          <LI><p>Help</p></LI>
+        </ul>
+      </div>
+      <div class="Stores-container">
+        <h3>Stores</h3>
+        <ul>
+          <li><p2>New York</p2></li>
+          <li><p2>Los Angeles</p2></li>
+          <li><p2>Chicago</p2></li>
+          <li><p2>Houston</p2></li>
+          <li><p2>Phoenix</p2></li>
+          <li><p2>Philadelphia</p2></li>
+          <li><p2>San Antonio</p2></li>
+          <li><p2>San Diego</p2></li>
+        </ul>
+      </div>
+      
+      <!-- End page content -->
+    </div>
+
+    <!-- Newsletter Modal -->
+    <div id="newsletter" class="ucse-modal">
+      <div class="ucse-modal-content ucse-animate-zoom" style="padding: 32px">
+        <div class="ucse-container ucse-white ucse-center">
+          <i
+            onclick="document.getElementById('newsletter').style.display='none'"
+            class="fa fa-remove ucse-right ucse-button ucse-transparent ucse-xxlarge"
+          ></i>
+          <h2 class="ucse-wide">NEWSLETTER</h2>
+          <p>
+            Join our mailing list to receive updates on new arrivals and special
+            offers.
+          </p>
+          <p>
+            <input
+              class="ucse-input ucse-border"
+              type="text"
+              placeholder="Enter e-mail"
+            />
+          </p>
+          <button
+            type="button"
+            class="ucse-button ucse-padding-large ucse-red ucse-margin-bottom"
+            onclick="document.getElementById('newsletter').style.display='none'"
+          >
+            Subscribe
+          </button>
+        </div>
+      </div>
+    </div>
+    <script src="./js/script.js"></script>
+  </body>
+</html>
